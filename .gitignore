@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Model weights (downloaded on demand)
+models/*.pt
+models/*.onnx
+*.pth
+
+# Outputs (videos anotados, JSON, crops)
+outputs/
+
+# Test fixtures (may be large)
+tests/fixtures/*.mp4
+tests/fixtures/*.mov
+
+# Face gallery (private)
+faces/*.jpg
+faces/*.png
+faces/*.pkl
+
+# IDE
+.vscode/
+.idea/
